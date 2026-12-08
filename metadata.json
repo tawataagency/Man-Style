@@ -1,0 +1,8 @@
+{
+  "name": "مَن استایل",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مَن استایل— فروش انواع پوشاک مردانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

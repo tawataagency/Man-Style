@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F4F5F7"/>
+  <defs>
+    <linearGradient id="denimGrad" x1="210" y1="56" x2="390" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D4A6B"/>
+      <stop offset="100%" stop-color="#192C44"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="404" rx="120" ry="12" fill="#0D1B22" opacity="0.1"/>
+  <!-- Denim silhouette -->
+  <path d="M216 56H384L392 124L370 390H314L300 188L286 390H230L208 124L216 56Z" fill="url(#denimGrad)"/>
+  <!-- Waistband -->
+  <rect x="216" y="56" width="168" height="28" fill="#213854"/>
+  <line x1="216" y1="84" x2="384" y2="84" stroke="#D99B4E" stroke-width="1.5"/>
+  <!-- Belt loops -->
+  <rect x="238" y="54" width="8" height="32" rx="1.5" fill="#294466"/>
+  <rect x="296" y="54" width="8" height="32" rx="1.5" fill="#294466"/>
+  <rect x="354" y="54" width="8" height="32" rx="1.5" fill="#294466"/>
+  <!-- Copper rivets & top button -->
+  <circle cx="300" cy="70" r="5" fill="#C98A3E"/>
+  <circle cx="242" cy="100" r="2.5" fill="#C98A3E"/>
+  <circle cx="358" cy="100" r="2.5" fill="#C98A3E"/>
+  <!-- Contrast stitching pockets & fly -->
+  <path d="M300 84V146C300 156 293 162 287 164" stroke="#D99B4E" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M218 92C236 112 246 130 246 146" stroke="#D99B4E" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M382 92C364 112 354 130 354 146" stroke="#D99B4E" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Coin pocket -->
+  <path d="M342 92H366V110H342V92Z" stroke="#D99B4E" stroke-width="1.4"/>
+  <!-- Subtle wash fade on thighs -->
+  <ellipse cx="262" cy="216" rx="18" ry="62" fill="#41658E" opacity="0.25"/>
+  <ellipse cx="338" cy="216" rx="18" ry="62" fill="#41658E" opacity="0.25"/>
+  <!-- Selvedge hem -->
+  <line x1="230" y1="382" x2="286" y2="382" stroke="#D99B4E" stroke-width="1.5"/>
+  <line x1="314" y1="382" x2="370" y2="382" stroke="#D99B4E" stroke-width="1.5"/>
+</svg>

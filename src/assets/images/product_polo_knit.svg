@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F4F5F7"/>
+  <defs>
+    <linearGradient id="poloGrad" x1="210" y1="70" x2="390" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F7F2"/>
+      <stop offset="100%" stop-color="#E4E7DC"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="396" rx="122" ry="12" fill="#0D1B22" opacity="0.09"/>
+  <!-- Sleeves -->
+  <path d="M210 100L148 182L184 208L222 156L210 100Z" fill="#EAECE2" stroke="#D1D5C8" stroke-width="1.5"/>
+  <path d="M390 100L452 182L416 208L378 156L390 100Z" fill="#EAECE2" stroke="#D1D5C8" stroke-width="1.5"/>
+  <!-- Ribbed cuffs -->
+  <path d="M148 182L184 208L178 216L142 190Z" fill="#00577D"/>
+  <path d="M452 182L416 208L422 216L458 190Z" fill="#00577D"/>
+  <!-- Body -->
+  <path d="M248 74C230 82 214 92 206 102L216 364C216 370 222 374 228 374H372C378 374 384 370 384 364L394 102C386 92 370 82 352 74L300 96L248 74Z" fill="url(#poloGrad)" stroke="#D1D5C8" stroke-width="1.5"/>
+  <!-- Collar -->
+  <path d="M248 74L276 116L300 100L264 68L248 74Z" fill="#FFFFFF" stroke="#C5CABD" stroke-width="1.5"/>
+  <path d="M352 74L324 116L300 100L336 68L352 74Z" fill="#FFFFFF" stroke="#C5CABD" stroke-width="1.5"/>
+  <path d="M264 68C284 62 316 62 336 68L300 96L264 68Z" fill="#00577D"/>
+  <!-- Placket & zip -->
+  <rect x="292" y="96" width="16" height="84" rx="4" fill="#FFFFFF" stroke="#C5CABD" stroke-width="1.2"/>
+  <line x1="300" y1="100" x2="300" y2="174" stroke="#00577D" stroke-width="2.5"/>
+  <rect x="296" y="138" width="8" height="14" rx="2" fill="#334155"/>
+  <!-- Subtle knit rib hem -->
+  <rect x="216" y="358" width="168" height="16" rx="4" fill="#E0E3D7" stroke="#C5CABD" stroke-width="1"/>
+</svg>

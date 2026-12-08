@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F4F5F7"/>
+  <defs>
+    <linearGradient id="leatherStrap" x1="160" y1="110" x2="440" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A2D1D"/>
+      <stop offset="100%" stop-color="#2B180E"/>
+    </linearGradient>
+    <linearGradient id="buckleGrad" x1="140" y1="220" x2="230" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="305" cy="364" rx="150" ry="14" fill="#0D1B22" opacity="0.1"/>
+  <!-- Coiled leather belt -->
+  <ellipse cx="315" cy="215" rx="125" ry="96" stroke="url(#leatherStrap)" stroke-width="34"/>
+  <ellipse cx="315" cy="215" rx="92" ry="64" stroke="#1E1008" stroke-width="24" opacity="0.45"/>
+  <ellipse cx="315" cy="215" rx="125" ry="96" stroke="#6E4630" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Belt tail extending left -->
+  <path d="M180 286H340C356 286 368 296 368 308C368 320 356 330 340 330H180V286Z" fill="url(#leatherStrap)"/>
+  <!-- Belt holes -->
+  <circle cx="310" cy="308" r="3" fill="#180D07"/>
+  <circle cx="326" cy="308" r="3" fill="#180D07"/>
+  <circle cx="342" cy="308" r="3" fill="#180D07"/>
+  <!-- Brushed matte buckle -->
+  <rect x="132" y="276" width="66" height="64" rx="10" stroke="url(#buckleGrad)" stroke-width="10" fill="none"/>
+  <rect x="190" y="282" width="14" height="52" rx="3" fill="#2A170D"/>
+  <line x1="192" y1="308" x2="146" y2="308" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+</svg>

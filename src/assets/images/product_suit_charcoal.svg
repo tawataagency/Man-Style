@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F4F5F7"/>
+  <defs>
+    <linearGradient id="suitBody" x1="200" y1="60" x2="400" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D333B"/>
+      <stop offset="100%" stop-color="#1B2026"/>
+    </linearGradient>
+    <linearGradient id="suitLapel" x1="250" y1="70" x2="350" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#373E47"/>
+      <stop offset="100%" stop-color="#22272E"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft studio shadow -->
+  <ellipse cx="300" cy="408" rx="140" ry="14" fill="#0D1B22" opacity="0.1"/>
+  <!-- Dress trousers behind -->
+  <path d="M242 265H358L366 392H316L300 302L284 392H234L242 265Z" fill="#1F242B"/>
+  <path d="M258 272L252 388" stroke="#303741" stroke-width="1.5"/>
+  <path d="M342 272L348 388" stroke="#303741" stroke-width="1.5"/>
+  <!-- White shirt V -->
+  <path d="M262 66H338L300 220L262 66Z" fill="#FFFFFF"/>
+  <!-- Silk tie -->
+  <path d="M294 82H306L309 98L304 205L300 214L296 205L291 98L294 82Z" fill="#00577D"/>
+  <!-- Jacket sleeves -->
+  <path d="M210 92L166 266L196 276L230 144L210 92Z" fill="#232830"/>
+  <path d="M390 92L434 266L404 276L370 144L390 92Z" fill="#232830"/>
+  <!-- Jacket main body -->
+  <path d="M256 64C236 70 214 82 204 94L218 294C218 300 224 304 232 304H294L300 284L306 304H368C376 304 382 300 382 294L396 94C386 82 364 70 344 64L300 222L256 64Z" fill="url(#suitBody)"/>
+  <!-- Lapels -->
+  <path d="M256 64L238 118L254 132L244 146L300 222L272 72L256 64Z" fill="url(#suitLapel)" stroke="#3D444E" stroke-width="1"/>
+  <path d="M344 64L362 118L346 132L356 146L300 222L328 72L344 64Z" fill="url(#suitLapel)" stroke="#3D444E" stroke-width="1"/>
+  <!-- Pocket square -->
+  <path d="M332 142L354 134L356 148L332 148Z" fill="#F6FAE0"/>
+  <line x1="330" y1="148" x2="360" y2="148" stroke="#3D444E" stroke-width="2"/>
+  <!-- Waist pockets -->
+  <rect x="232" y="232" width="38" height="7" rx="2" fill="#181C21" stroke="#3D444E" stroke-width="1"/>
+  <rect x="330" y="232" width="38" height="7" rx="2" fill="#181C21" stroke="#3D444E" stroke-width="1"/>
+  <!-- Buttons -->
+  <circle cx="300" cy="226" r="4.5" fill="#111418" stroke="#4B5563" stroke-width="1"/>
+  <circle cx="300" cy="258" r="4.5" fill="#111418" stroke="#4B5563" stroke-width="1"/>
+</svg>

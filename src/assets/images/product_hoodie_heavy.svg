@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F4F5F7"/>
+  <defs>
+    <linearGradient id="hoodieGrad" x1="200" y1="70" x2="400" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E6589"/>
+      <stop offset="100%" stop-color="#004463"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="402" rx="135" ry="12" fill="#0D1B22" opacity="0.1"/>
+  <!-- Hood -->
+  <path d="M244 82C244 48 268 34 300 34C332 34 356 48 356 82L340 108H260L244 82Z" fill="#003E59"/>
+  <path d="M256 76C266 56 334 56 344 76L330 102H270L256 76Z" fill="#092938"/>
+  <!-- Sleeves -->
+  <path d="M210 106L138 258L174 274L224 166L210 106Z" fill="#004D6E"/>
+  <path d="M390 106L462 258L426 274L376 166L390 106Z" fill="#004D6E"/>
+  <!-- Ribbed cuffs -->
+  <path d="M138 258L174 274L168 290L132 274Z" fill="#003952"/>
+  <path d="M462 258L426 274L432 290L468 274Z" fill="#003952"/>
+  <!-- Main torso -->
+  <path d="M254 88C234 94 218 100 208 108L216 364H384L392 108C382 100 366 94 346 88L300 112L254 88Z" fill="url(#hoodieGrad)"/>
+  <!-- Drawstrings -->
+  <path d="M286 106V162" stroke="#F6FAE0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M314 106V162" stroke="#F6FAE0" stroke-width="3" stroke-linecap="round"/>
+  <!-- Kangaroo pocket -->
+  <path d="M244 260H356L370 338H230L244 260Z" fill="#003F5B" stroke="#0C7AA8" stroke-width="1.2"/>
+  <!-- Bottom ribbed hem -->
+  <rect x="216" y="352" width="168" height="22" rx="4" fill="#003952"/>
+</svg>
